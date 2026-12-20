@@ -1,0 +1,19 @@
+# Private content (personal messages, dates, secret code) - never published.
+# The firmware falls back to personal_example.h when this file is missing.
+firmware/masa_robotu/personal.h
+
+# Build output
+build/
+*.hex
+*.elf
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

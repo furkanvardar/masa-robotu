@@ -1,0 +1,46 @@
+# ======================================================================
+# Masa Robotu - melody file (EXAMPLE)
+# Copy this file, rename it (e.g. my_song.txt) and write your own notes.
+# Then run tools\melody_converter.ps1: your songs come first in music mode.
+# Example: Ode to Joy (Beethoven, public domain) - first line.
+#
+# RULES
+#  - Lines starting with '#' are comments.
+#  - AD:    song name shown on the LCD (max 16 characters; "ad" = name).
+#  - TEMPO: quarter notes per minute (as written in the score; 100 if unknown).
+#  - One note per line:  NOTE  LENGTH
+#      NOTE : Do Re Mi Fa Sol La Si   (solfege: C D E F G A B)
+#             sharp: add # (Fa#, Do#), flat: add b (Sib, Mib)
+#             rest: Sus
+#             octave (treble clef):
+#               - Do in the 3rd space of the staff and the notes above it
+#                 (Re, Mi, Fa, Sol, La, Si): write nothing.
+#               - Notes BELOW that Do: add 4
+#                 middle-line Si -> Si4, La4, Sol4, Fa4, bottom-line
+#                 Mi -> Mi4 (also with accidentals: Sib4, Fa#4)
+#               - Do on the ledger lines above the staff and higher: add 6
+#                 (e.g. Do6, Re6)
+#      LENGTH : 1 = whole, 2 = half, 4 = quarter, 8 = eighth, 16 = sixteenth
+#               dotted note: add a dot  4.  8.
+#  - Write repeats out in full: the notes one per line, in playing order.
+# ======================================================================
+
+AD: Ode to Joy
+TEMPO: 120
+
+Mi 4
+Mi 4
+Fa 4
+Sol 4
+Sol 4
+Fa 4
+Mi 4
+Re 4
+Do 4
+Do 4
+Re 4
+Mi 4
+Mi 4.
+Re 8
+Re 2
+Sus 4
