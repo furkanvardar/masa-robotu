@@ -8,7 +8,14 @@ a temperature/humidity sensor, all inside a parametrically designed,
 *Masa Robotu* is Turkish for "desk robot". The firmware is written in English;
 the texts the robot shows on its screen are in Turkish.
 
-![Enclosure render](enclosure/render.png)
+<p align="center">
+  <img src="photos/front.jpg" alt="Masa Robotu showing temperature and humidity" width="420">
+</p>
+
+| | | |
+|:---:|:---:|:---:|
+| ![Game menu on the LCD](photos/games_menu.jpg) | ![Three-quarter view](photos/three_quarter.jpg) | ![Side view with the arm and ear](photos/side.jpg) |
+| Game menu | Three-quarter view | Side view |
 
 ## Features
 
@@ -139,6 +146,7 @@ firmware/masa_robotu/   Arduino sketch (one module per feature)
   romantic_mode.*, special_day.*
   personal_example.h    placeholder personal content (see below)
 enclosure/              parametric enclosure: Python script, STLs, images
+photos/                 photos of the finished robot
 tools/                  melody converter
 melodies/               melody text files (example included)
 ```
@@ -195,6 +203,8 @@ most 16 characters per row.
 The enclosure is designed in Python with
 [manifold3d](https://github.com/elalish/manifold), and every dimension is a
 parameter at the top of `enclosure/desk_robot_enclosure.py`.
+
+![Enclosure render](enclosure/render.png)
 
 - The robot has a rounded head and body; the assembled size is about
   18 × 12 × 21 cm.
