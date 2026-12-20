@@ -12,10 +12,12 @@ the texts the robot shows on its screen are in Turkish.
   <img src="photos/front.jpg" alt="Masa Robotu showing temperature and humidity" width="420">
 </p>
 
-| | | |
-|:---:|:---:|:---:|
-| ![Game menu on the LCD](photos/games_menu.jpg) | ![Three-quarter view](photos/three_quarter.jpg) | ![Side view with the arm and ear](photos/side.jpg) |
-| Game menu | Three-quarter view | Side view |
+<p align="center">
+  <img src="photos/games_menu.jpg" alt="Game menu on the LCD" width="260">
+  <img src="photos/three_quarter.jpg" alt="Three-quarter view" width="260">
+  <img src="photos/side.jpg" alt="Side view with the arm and ear" width="260">
+</p>
+<p align="center"><em>Game menu · three-quarter view · side view</em></p>
 
 ## Features
 
